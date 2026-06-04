@@ -1,15 +1,5 @@
-# Tengen Portfolio
+# Demon's Within (Visual Novel)
 
-## This is my portfolio site
-It includes :
-- A image
-- text 
-- And color
-<<<<<<< HEAD
-=======
+This is the most disturbing piece I have ever written but who's to say I won't write worse 
 
-
-## Preview
-
-![Website Preview](https://cdn.hackclub.com/019e7f76-8318-7440-86f6-e8fa2ca9cef3/screenshot.png)
->>>>>>> origin/main
+This will be it's site and my first ever game release
