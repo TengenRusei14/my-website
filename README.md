@@ -10,6 +10,8 @@
 This is my first ever web project!
 It's super basic right now and missing a LOT of features, but hey, we all start somewhere, right?
 
+Imagink is a super simple drawing/sketching page where you can doodle your ideas instead of just daydreaming about them.
+
 ---
 
 ## What does it do?
