@@ -2,6 +2,10 @@ window.onload = function() {
 
     let canvas = document.getElementById("paint-canvas");
     let context = canvas.getContext("2d");
+    context.lineCap = 'round';
+    context.lineJoin = 'round';
+    context.shadowblur = 20;
+    context.shadowColor = "#000000"
     let boundings = canvas.getBoundingClientRect();
     let range = document.getElementById("brush").value; 
     let mouseX = 0;
